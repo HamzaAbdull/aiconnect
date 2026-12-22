@@ -64,3 +64,31 @@ word and added spacing pulls them apart.
 | `cors.mjs` | The answers to a browser on another origin, tested in `cors.test.mjs` |
 
 The [Web Components guide](https://tensorpass.app/docs/modules/web-components) lists every attribute of the chat.
+ ## Mobile setup and troubleshooting
+
+The Bookshop demo can be explored on mobile devices through StackBlitz, although the experience may vary depending on the browser and device.
+
+### Opening the demo on mobile
+
+1. Open the Bookshop example using the StackBlitz link.
+2. Allow the project to load completely.
+3. Switch between the editor and preview using the StackBlitz interface.
+4. If the preview provides an option to open it in a separate browser tab, use that option.
+5. Connect your AI account through the chat when prompted.
+
+### Troubleshooting a blank preview
+
+If the preview remains blank or does not respond:
+
+- Wait for the project and its dependencies to finish loading.
+- Refresh the preview.
+- Check your internet connection.
+- Reopen the StackBlitz project.
+- Try another supported mobile browser.
+
+### AI Wallet connection
+The AI Wallet connection is used to interact with the demo through your AI account. Follow the connection instructions shown by the application.
+
+### Alternative testing
+
+If StackBlitz does not run properly on your mobile device, try opening the project on a desktop browser. You can also run it locally using the "npm install" and "npm start" commands described above.
